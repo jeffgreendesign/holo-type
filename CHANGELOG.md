@@ -4,6 +4,18 @@ All notable changes to this project go here.
 
 I'm following [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+- **Next.js 16.5.3:** Upgraded from 16.2.5, covering the Oct–Nov 2026 advisories (image optimization RCEs, `use cache` RCE, `next/og` RCE, Server Actions DoS, cache poisoning/disclosure, SSRF). Supersedes PRs #10 and #11.
+- **Transitive fixes:** `sharp` 0.35.6, `postcss` 8.5.35 (override floor raised to `^8.5.23`), `ws` and `protobufjs` via `@google/genai`, plus dev-tooling patches. `npm audit` reports 0 vulnerabilities.
+
+### Changed
+- **Model Refresh:** Moved from `gemini-3.1-flash-lite` (deprecated, shutdown 2027-05-07) to `gemini-3.5-flash-lite`.
+- **SDK:** `@google/genai` 2.0 → 3.11. The SDK now defaults to the Gemini API `v1` endpoint and requires Node.js 22+; added `engines.node >=22`.
+- **Dependencies:** React 19.2.9, `eslint-config-next` 16.5.3, `lucide-react` 1.94, `tailwind-merge` 3.7, Tailwind CSS 4.3, `@types/node` 22.
+- **Config:** Set `partialPrefetching: false` explicitly (same behavior as unset; silences the build warning).
+
 ## [0.4.0] - 2026-05-11
 
 ### Added

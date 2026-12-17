@@ -18,6 +18,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
+  // Unset behaves like false; explicit to keep current prefetch behavior and silence the 16.4+ warning.
+  partialPrefetching: false,
   async headers() {
     const isDev = process.env.NODE_ENV === "development";
     const csp = [

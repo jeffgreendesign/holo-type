@@ -163,11 +163,11 @@ export async function POST(req: NextRequest) {
     }
 
     const ai = new GoogleGenAI({ apiKey });
-    // Using gemini-3.1-flash-lite (stable 3.1 variant verified via listModels)
-    const modelId = "models/gemini-3.1-flash-lite";
+    // gemini-3.5-flash-lite: stable replacement for gemini-3.1-flash-lite (deprecated, shutdown 2027-05-07)
+    const modelId = "models/gemini-3.5-flash-lite";
 
     const systemInstruction = `
-      You are a Senior Team USA Analyst powered by Gemini 3.1. 
+      You are a Senior Team USA Analyst powered by Gemini 3.5. 
       Your task is to analyze a user's description of how they move and work through their day, and identify their "Historical Alignment" with Team USA's 120-year legacy of Olympic and Paralympic excellence.
 
       ### HISTORICAL DATA GROUNDING

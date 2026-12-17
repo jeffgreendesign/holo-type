@@ -1,17 +1,17 @@
 # Holo-Type
 
-Generate Team USA athlete archetypes from your daily routine. Built on Gemini 3.1, grounded in 120 years of Olympedia data. A submission for the Team USA x Google Cloud "Vibe Code for Gold" hackathon.
+Generate Team USA athlete archetypes from your daily routine. Built on Gemini 3.5 Flash-Lite, grounded in 120 years of Olympedia data. A submission for the Team USA x Google Cloud "Vibe Code for Gold" hackathon.
 
 [Live demo](https://holo-type--holo-type.us-east4.hosted.app/) · [Devpost](https://devpost.com/software/holo-type) · [Demo Video](https://youtu.be/-FlPM1UwPA4)
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Gemini 3.1 Flash Lite](https://img.shields.io/badge/Gemini-3.1_Flash_Lite-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
+[![Gemini 3.5 Flash Lite](https://img.shields.io/badge/Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![Tailwind CSS 4.0](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
 ## What it does
 
-Pick a movement preset or describe your daily work style. The backend sends that context to `gemini-3.1-flash-lite` with `ThinkingLevel.MEDIUM` and a strict JSON schema. The model returns an archetype with stats, rarity, and two narratives, Olympic and Paralympic. The frontend renders it as a 3D holographic card with iridescent shaders and pointer-tracked physics.
+Pick a movement preset or describe your daily work style. The backend sends that context to `gemini-3.5-flash-lite` with `ThinkingLevel.MEDIUM` and a strict JSON schema. The model returns an archetype with stats, rarity, and two narratives, Olympic and Paralympic. The frontend renders it as a 3D holographic card with iridescent shaders and pointer-tracked physics.
 
 No athlete names, likenesses, or individual scores. NIL-compliant.
 
@@ -40,7 +40,7 @@ Every generation request returns both Olympic and Paralympic narratives. The sch
 ```mermaid
 graph TD
     A[User input] --> B[API route /api/generate]
-    B --> C[Gemini 3.1 Flash Lite]
+    B --> C[Gemini 3.5 Flash Lite]
     C --> D{JSON archetype}
     D --> E[Olympic narrative]
     D --> F[Paralympic narrative]
@@ -54,7 +54,7 @@ graph TD
 | Framework | Next.js 16 (App Router), React 19         |
 | Styling   | Tailwind CSS 4                            |
 | Animation | Framer Motion 12                          |
-| AI        | Gemini 3.1 Flash Lite via `@google/genai` |
+| AI        | Gemini 3.5 Flash Lite via `@google/genai` |
 | Hosting   | Firebase App Hosting (`us-east4`)         |
 | Secrets   | Google Cloud Secret Manager               |
 | Export    | `html-to-image` for 9:16 and 1:1 posters  |
@@ -72,7 +72,7 @@ The cards feel physical without breaking on steep tilt angles. Three things make
 | Component           | Status    | Notes                                                    |
 | ------------------- | --------- | -------------------------------------------------------- |
 | Historical data     | Authentic | Aggregated from 120 years of Team USA Olympedia results. |
-| AI reasoning        | Real-time | Single Gemini 3.1 Flash Lite inference per generation.   |
+| AI reasoning        | Real-time | Single Gemini 3.5 Flash Lite inference per generation.   |
 | Parity check        | Mandatory | Both narratives enforced at the schema level.            |
 | Rarity engine       | Dynamic   | Calculated from the uniqueness of the alignment.         |
 | Identity protection | Redacted  | NIL-compliant. No athlete names or likenesses.           |
@@ -82,7 +82,7 @@ The cards feel physical without breaking on steep tilt angles. Three things make
 | Criterion    | Response                                                                                                             |
 | ------------ | -------------------------------------------------------------------------------------------------------------------- |
 | Impact       | Architectural parity puts Olympic and Paralympic narratives on equal footing by default, in every generation.        |
-| Tech depth   | Gemini 3.1 with structured JSON output, grounded on a sanitized 120-year Olympedia dataset. Next.js 16 and React 19. |
+| Tech depth   | Gemini 3.5 Flash-Lite with structured JSON output, grounded on a sanitized 120-year Olympedia dataset. Next.js 16 and React 19. |
 | Presentation | 3D holographic cards with pointer-tracked iridescent shaders and tuned liquid physics.                               |
 
 ## Setup

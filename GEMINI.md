@@ -4,9 +4,9 @@ Holo-Type is a Next.js 16 and React 19 app that generates AI-powered athlete arc
 
 ## Project Overview
 
-- **Framework:** Next.js 16.2.4 (App Router)
-- **Library:** React 19.2.4
-- **AI:** Google Gemini AI (`gemini-3.1-flash`)
+- **Framework:** Next.js 16.5.3 (App Router)
+- **Library:** React 19.2.9
+- **AI:** Google Gemini AI (`gemini-3.5-flash-lite`)
 - **Styling:** Tailwind CSS 4
 - **Language:** TypeScript
 - **Architecture:** Next.js App Router with AI route handlers.
@@ -15,7 +15,7 @@ Holo-Type is a Next.js 16 and React 19 app that generates AI-powered athlete arc
 
 ### 1. Archetype Generator (`app/api/generate/route.ts`)
 
-- The backend uses `GoogleGenAI` (v2.0+) to talk to `gemini-3.1-flash-lite`.
+- The backend uses `GoogleGenAI` (v3.0+) to talk to `gemini-3.5-flash-lite`.
 - **Data Grounding:** The generator is grounded in a **120-year historical dataset** of Team USA achievements (`data/team_usa_summary.json`). This ensures archetypes are based on real physical traits, regional hotspots, and sports legacies.
 - **Thinking Levels:** Uses `ThinkingLevel.MEDIUM` for enhanced reasoning and narrative quality.
 - **Prompt:** Uses a structured `systemInstruction` to get a JSON response for an athlete archetype.
