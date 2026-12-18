@@ -8,8 +8,8 @@ This is the design spec for upgrading Holo-Type's visuals. Presentation is 30% o
 
 ## Stack
 
-- **Next.js 16.2.4**
-- **React 19.2.4**
+- **Next.js 16.5.3**
+- **React 19.2.9**
 - **Tailwind CSS 4**
 - **Animation:** `motion/react` (Framer Motion 12)
 - **Icons:** `lucide-react`

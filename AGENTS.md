@@ -3,10 +3,10 @@
 Holo-Type turns athlete bios into AI-generated archetypes with a holographic aesthetic.
 
 ## Tech Stack
-- **Next.js 16.2.4** (App Router)
-- **React 19.2.4**
+- **Next.js 16.5.3** (App Router)
+- **React 19.2.9**
 - **Tailwind CSS 4**
-- **Google Gemini AI** (`gemini-2.5-flash`)
+- **Google Gemini AI** (`gemini-3.5-flash-lite`)
 - **Animation:** `motion/react` (Framer Motion 12)
 - **Icons:** `lucide-react`
 
