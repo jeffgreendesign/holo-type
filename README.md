@@ -55,7 +55,7 @@ graph TD
 | Styling   | Tailwind CSS 4                            |
 | Animation | Framer Motion 12                          |
 | AI        | Gemini 3.5 Flash Lite via `@google/genai` |
-| Hosting   | Firebase App Hosting (`us-east4`)         |
+| Hosting   | Firebase App Hosting (`us-east4`), Node.js 22+ |
 | Secrets   | Google Cloud Secret Manager               |
 | Export    | `html-to-image` for 9:16 and 1:1 posters  |
 
@@ -87,9 +87,12 @@ The cards feel physical without breaking on steep tilt angles. Three things make
 
 ## Setup
 
+Requires Node.js 22 or later.
+
 1. Clone the repo.
-2. Add `GEMINI_API_KEY` to `.env.local`.
-3. Run `npm install && npm run dev`.
+2. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey). The key's Google Cloud project needs billing with available credits, or generation fails.
+3. Add `GEMINI_API_KEY` to `.env.local`.
+4. Run `npm install && npm run dev`.
 
 ## Color palette
 
