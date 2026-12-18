@@ -15,7 +15,7 @@ I'm following [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Sema
 - **SDK:** `@google/genai` 2.0 → 3.11. The SDK now defaults to the Gemini API `v1` endpoint and requires Node.js 22+; added `engines.node >=22`.
 - **Dependencies:** React 19.2.9, `eslint-config-next` 16.5.3, `lucide-react` 1.94, `tailwind-merge` 3.7, Tailwind CSS 4.3, `@types/node` 22.
 - **Config:** Set `partialPrefetching: false` explicitly (same behavior as unset; silences the build warning).
-- **Docs:** README setup now lists the Node.js 22+ requirement and where to get a Gemini API key (billing must have credits).
+- **Docs:** README setup now lists the Node.js 22+ requirement and where to get a Gemini API key (paid-tier projects need billing credits).
 
 ## [0.4.0] - 2026-05-11
 

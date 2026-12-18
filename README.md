@@ -90,7 +90,7 @@ The cards feel physical without breaking on steep tilt angles. Three things make
 Requires Node.js 22 or later.
 
 1. Clone the repo.
-2. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey). The key's Google Cloud project needs billing with available credits, or generation fails.
+2. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey). The free tier works within its limits. If the key's Google Cloud project has billing enabled (paid tier), its billing account needs available credits, or generation fails.
 3. Add `GEMINI_API_KEY` to `.env.local`.
 4. Run `npm install && npm run dev`.
 
